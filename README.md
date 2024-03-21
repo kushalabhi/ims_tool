@@ -1,6 +1,5 @@
 # Inventory Management System
-Amzing Project on Management System
-Check Demo Here : https://www.youtube.com/watch?v=9UZM8MmY1T8
+Inventory Management System
 
 -Open source inventory management system with php and mysql
 
@@ -18,7 +17,7 @@ Check Demo Here : https://www.youtube.com/watch?v=9UZM8MmY1T8
 
 ```
 Need to change
-store_url in db_connect.php
+store_url in db_connect.php to local project path
 
 Login Credentials
 Id : admin
